@@ -40,21 +40,21 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@changesets/cli": "3.1.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@flopflip/vitest-config": "workspace:*",
     "@manypkg/cli": "0.25.1",
     "@types/jest": "30.0.0",
-    "@types/lodash": "4.17.27",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
-    "@vitest/ui": "5.1.1",
+    "@types/lodash": "4.17.28",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "5.1.2",
     "husky": "9.1.7",
     "jsdom": "31.0.1",
-    "lint-staged": "17.6.2",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "lint-staged": "17.6.3",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "pinst": "3.0.0",
     "raf": "3.4.1",
     "react": "catalog:",
@@ -64,7 +64,7 @@
     "ts-node": "10.9.2",
     "tslib": "2.9.1",
     "typescript": "catalog:",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "catalog:"
   },
   "devEngines": {
@@ -78,7 +78,7 @@
     "node": ">=24",
     "pnpm": ">=12.4"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "bundlewatch": {
     "files": [
       {

@@ -5,7 +5,7 @@ catalog:
   '@launchdarkly/js-client-sdk': 4.14.4
   '@testing-library/dom': 10.4.2
   '@testing-library/jest-dom': 8.0.0
-  '@types/react': 19.3.0
+  '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   globalthis: 1.0.4
   lodash: 4.18.1
@@ -16,7 +16,7 @@ catalog:
   ts-deepmerge: 8.0.0
   tsdown: 0.23.7
   typescript: 7.0.2
-  vitest: 5.1.1
+  vitest: 5.1.2
 overrides:
   '@types/react': 'catalog:'
   '@types/react-dom': 'catalog:'
