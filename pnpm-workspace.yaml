@@ -2,7 +2,7 @@ packages:
   - packages/*
   - tooling/*
 catalog:
-  '@launchdarkly/js-client-sdk': 4.14.4
+  '@launchdarkly/js-client-sdk': 4.14.5
   '@testing-library/dom': 10.4.2
   '@testing-library/jest-dom': 8.0.0
   '@types/react': 19.3.3
@@ -14,7 +14,7 @@ catalog:
   react-dom: 19.3.1
   tiny-warning: 1.0.3
   ts-deepmerge: 8.0.0
-  tsdown: 0.23.7
+  tsdown: 0.23.8
   typescript: 7.0.2
   vitest: 5.1.2
 overrides:
